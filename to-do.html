@@ -1,0 +1,47 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minimal To‑Do</title>
+  <meta name="description" content="A simple, modern, minimalist to-do list" />
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="app" role="application" aria-labelledby="app-title">
+    <header>
+      <div>
+        <h1 id="app-title">Minimal To‑Do</h1>
+        <p class="lead">A clean, focused list — type + Enter to add</p>
+      </div>
+      <div class="small" id="count">0 items</div>
+    </header><section class="input-row" aria-hidden="false">
+  <input id="todoInput" class="new-todo" type="text" placeholder="Add a new task..." aria-label="Add a new task" />
+  <button class="add" id="addBtn" aria-label="Add task">Add</button>
+</section>
+
+<section class="card" aria-live="polite">
+  <ul id="list" class="list" role="list"></ul>
+  <div id="empty" class="empty" style="display:none">No tasks yet — add something to get started ✨</div>
+
+  <div class="controls">
+    <div class="filters" role="tablist" aria-label="Filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="active">Active</button>
+      <button class="filter" data-filter="completed">Completed</button>
+    </div>
+
+    <div style="display:flex;gap:8px;align-items:center">
+      <button class="btn-ghost" id="clearCompleted" title="Clear completed tasks">Clear completed</button>
+      <button class="btn-ghost" id="clearAll" title="Clear all tasks">Clear all</button>
+    </div>
+  </div>
+</section>
+
+  </main>  
+  <script src="script.js">
+  
+  </script>
+  </body>
+</html>
